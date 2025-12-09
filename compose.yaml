@@ -1,0 +1,7 @@
+﻿services:
+  projcsharp.api:
+    image: projcsharp.api
+    build:
+      context: .
+      dockerfile: projCSharp.Api/Dockerfile
+
